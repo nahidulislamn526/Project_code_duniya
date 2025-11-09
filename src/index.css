@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --font-anek: "Anek Bangl", "sans-serif";
+  --color-secondary: #1B263B;
+}
